@@ -23,17 +23,17 @@ npm install
 npm start
 ```
 
-以下をブラウザで開きます。
+`npm start`で起動したまま、同じパソコンのブラウザに試したいステップのアドレスを入力してください。これらは自分のパソコン上で動いているサーバーのアドレスです。
 
-- ステップ1： http://127.0.0.1:5173/step01-one-view/
-- ステップ2： http://127.0.0.1:5173/step02-navigation/
-- ステップ3： http://127.0.0.1:5173/step03-subview/
-- ステップ4： http://127.0.0.1:5173/step04-two-panes/
-- ステップ5： http://127.0.0.1:5173/step05-four-panes/
-- ステップ6： http://127.0.0.1:5173/step06-split-views/
-- ステップ7： http://127.0.0.1:5173/step07-repository/
-- ステップ8： http://127.0.0.1:5173/step08-service-domain/
-- ステップ9： http://127.0.0.1:5173/step09-edit-dialog/
+- ステップ1： `http://127.0.0.1:5173/step01-one-view/`
+- ステップ2： `http://127.0.0.1:5173/step02-navigation/`
+- ステップ3： `http://127.0.0.1:5173/step03-subview/`
+- ステップ4： `http://127.0.0.1:5173/step04-two-panes/`
+- ステップ5： `http://127.0.0.1:5173/step05-four-panes/`
+- ステップ6： `http://127.0.0.1:5173/step06-split-views/`
+- ステップ7： `http://127.0.0.1:5173/step07-repository/`
+- ステップ8： `http://127.0.0.1:5173/step08-service-domain/`
+- ステップ9： `http://127.0.0.1:5173/step09-edit-dialog/`
 
 終了するには、サーバーを起動したターミナルで `Ctrl+C` を押します。WebixのJavaScriptとCSSはCDNから読み込みます。Webix Jetと、開発用サーバーのViteはこのフォルダ内にインストールします。
 
