@@ -1,0 +1,16 @@
+import { JetApp } from "webix-jet";
+import MyHomeView from "./views/home.js";
+
+// このアプリで使う画面名と、自分たちで作った画面クラスの対応表です。
+const myViews = {
+        home: MyHomeView
+};
+
+webix.ready(() => {
+    const myApp = new JetApp({
+        start: "/home",
+        // Jetが画面名を受け取ったとき、対応する画面クラスを返します。
+        views: myViewName => myViews[myViewName]
+    });
+    myApp.render();
+});
